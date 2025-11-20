@@ -88,4 +88,3 @@ curl -X POST http://localhost:5000/research \
   -d '{"question": "What is artificial intelligence?"}'
 ```
 
-## Project Structure
