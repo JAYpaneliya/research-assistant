@@ -13,7 +13,7 @@ class Config:
     # API Keys
     # ============================
     OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
-    OPENROUTER_ENDPOINT = os.getenv("OPENROUTER_ENDPOINT", "https://api.openrouter.ai/v1")
+    OPENROUTER_ENDPOINT = os.getenv("OPENROUTER_ENDPOINT", "https://api.openrouter.ai/api/v1")
     TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
 
     # Flask secret
