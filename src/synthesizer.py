@@ -17,12 +17,9 @@ class Synthesizer:
         # Read endpoint from env (if provided)
         endpoint_env = os.getenv("OPENROUTER_ENDPOINT", "").strip()
 
-        # --------- HARDEN ENDPOINT TO AVOID BAD HOSTS ---------
-        # We FORCE any OpenRouter endpoint to use the working host.
-        # This completely avoids 'api.openrouter.ai' DNS issues.
+       
         if "openrouter" in endpoint_env:
-            # No matter what they wrote (api.openrouter.ai, openrouter.api.ai, etc),
-            # we normalize to the known-good base:
+          
             endpoint = "https://openrouter.ai/api/v1"
         else:
             # If nothing provided, also default to the good base
