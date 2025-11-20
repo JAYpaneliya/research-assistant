@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Research Assistant</h1>
+            <p class="subtitle">Ask any question and get well-researched answers with sources</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <textarea 
+                    id="questionInput" 
+                    placeholder="e.g., What are the latest developments in artificial intelligence?"
+                    rows="4"
+                ></textarea>
+                
+                <button id="researchBtn" class="btn-primary">
+                    Research Answer
+                </button>
+            </div>
+
+            <div id="loadingSection" class="loading-section" style="display: none;">
+                <div class="spinner"></div>
+                <p id="loadingText">Processing your question...</p>
+            </div>
+
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <div class="card">
+                    <h2>Search Queries Generated</h2>
+                    <div id="queriesList" class="queries-list"></div>
+                </div>
+
+                <div class="card">
+                    <h2>Answer</h2>
+                    <div id="answerContent" class="answer-content"></div>
+                </div>
+
+                <div class="card">
+                    <h2>Sources</h2>
+                    <div id="sourcesList" class="sources-list"></div>
+                </div>
+            </div>
+
+            <div id="errorSection" class="error-section" style="display: none;">
+                <p id="errorMessage"></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built by Jay Paneliya with OpenRouter & Tavily Search</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
